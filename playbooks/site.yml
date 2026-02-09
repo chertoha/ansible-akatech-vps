@@ -1,6 +1,6 @@
-- name: Initial VPS configuration
+- name: Configure VPS
   hosts: vps
-  become: true
 
   roles:
     - base
+    - docker
